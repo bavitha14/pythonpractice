@@ -1,0 +1,2 @@
+This is a text doc which i want to copy to the other file
+
